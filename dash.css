@@ -1,0 +1,118 @@
+body {
+  background-image: url("bk2.jpg");
+  background-repeat:repeat;
+  background-position: center;
+  background-size: cover;
+}
+.navbar{
+    display: flex;
+    justify-content:end;
+    border:none;
+    border-radius: 40px;
+    padding:30px;
+    gap: 50px;
+    color:aliceblue;
+    
+    
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+    color:aliceblue;
+}
+
+nav a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 15px;
+    font-family: 'Nunito',sans-serif;
+}
+
+.nav1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  
+  padding: 13px;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 20px;
+
+}
+
+.nav1:hover{
+    background-color: blueviolet;
+    transform:scaleX(1.1)
+}
+
+
+.head{
+    
+    padding:30px;
+    border-radius: 30px;
+    display:grid;
+    justify-content: center;
+    width:700px;
+    margin-left: 300px;
+    margin-top: -80px;
+
+}
+
+.head h1{
+    font-family: 'Nunito',sans-serif;
+    font-size: 70px;
+    color: rgb(255, 255, 255);
+}
+.head h2{
+    font-family: 'Nunito',sans-serif;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+}
+
+/* Sidebar */
+.sidebar{
+  position: fixed;
+  top:0;
+  
+  height:100%;
+  background:#1111115e;
+  padding-top:60px;
+  transition:0.3s;
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.sidebar a{
+  display:block;
+  color:white;
+  padding:15px;
+  text-decoration:none;
+  font-family: 'Nunito',sans-serif;
+  font-size:large;
+}
+
+.sidebar a:hover{
+  background:#333;
+}
+
+.sidebar h1{
+    color: white;
+    font-family: 'Nunito',sans-serif;
+    font-size: 40px;
+}
+
+.search-bar input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    border: 2px solid white;
+    border-radius:40px;
+    width: 500px;
+    background: #ffffff54;
+}
+
+.search-bar input::placeholder{
+    font-size: larger;
+    color:white;
+}

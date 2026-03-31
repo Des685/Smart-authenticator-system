@@ -1,0 +1,1 @@
+const signUpForm= document.getElementById()
